@@ -37,10 +37,12 @@ struct GeneralSettingsView: View {
                         Text(strategy.title).tag(strategy)
                     }
                 }
-                Text("Paste restores your previous clipboard contents afterwards. "
-                    + "Typing avoids the clipboard but a few apps drop characters.")
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
+                Text(
+                    "Paste restores your previous clipboard contents afterwards. "
+                        + "Typing avoids the clipboard but a few apps drop characters."
+                )
+                .font(.caption)
+                .foregroundStyle(.secondary)
             }
 
             Section("Startup") {

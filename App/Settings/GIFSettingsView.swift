@@ -18,12 +18,14 @@ struct GIFSettingsView: View {
                 )
                 .textFieldStyle(.roundedBorder)
                 .font(.system(.body, design: .monospaced))
-                Text(bundledKeyPresent
-                    ? "This build includes a shared key. Add your own to avoid its rate limits."
-                    :
-                    "This build has no built-in key. Create a free app at developers.giphy.com and paste its key here.")
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
+                Text(
+                    bundledKeyPresent
+                        ? "This build includes a shared key. Add your own to avoid its rate limits."
+                        : "This build has no built-in key. "
+                        + "Create a free app at developers.giphy.com and paste its key here."
+                )
+                .font(.caption)
+                .foregroundStyle(.secondary)
                 Link("Get a GIPHY API key", destination: URL(string: "https://developers.giphy.com/dashboard/")!)
                     .font(.caption)
             }
