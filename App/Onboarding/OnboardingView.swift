@@ -13,9 +13,11 @@ struct OnboardingView: View {
             VStack(alignment: .leading, spacing: 6) {
                 Text("Welcome to Globalmoji")
                     .font(.title2.bold())
-                Text("Type “:” followed by a name in any app to search emoji, GIFs and ASCII faces. "
-                    + "Two permissions are needed for that to work.")
-                    .foregroundStyle(.secondary)
+                Text(
+                    "Type “:” followed by a name in any app to search emoji, GIFs and ASCII faces. "
+                        + "Two permissions are needed for that to work."
+                )
+                .foregroundStyle(.secondary)
             }
 
             permissionRow(
@@ -62,8 +64,11 @@ struct OnboardingView: View {
             }
             Button("Cancel", role: .cancel) {}
         } message: {
-            Text("macOS ties each grant to the exact build that asked for it, so after an update the switches can show "
-                + "on while this build is still blocked. Resetting clears them; you’ll be asked again after relaunch.")
+            Text(
+                "macOS ties each grant to the exact build that asked for it, so after an update the switches can "
+                    + "show on while this build is still blocked. Resetting clears them; "
+                    + "you’ll be asked again after relaunch."
+            )
         }
         .task {
             while !Task.isCancelled {
